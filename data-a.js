@@ -59,9 +59,7 @@ mn: {
     "Хэн хүсэлт гаргах: хүүхэд болон эцэг эх (асран хамгаалагч) хамт ирнэ. Эцэг эх хүүхдээс тусдаа хүсэлт гаргах боломжгүй.",
     "Харьяалал: хүүхдийн оршин суугаа хаягийн харьяа төв газар (газар, салбар)-т л боломжтой бөгөөд салбар газарт шийдвэрлэх боломжгүй.",
     "Хураамж: зөвшөөрөл олгох 80,000 вон + үнэмлэх 35,000 вон",
-    "Гадаад паспортын хугацаа дууссан ч хүлээн авч, дараа нь шинээр гаргуулж бөглөж болно.",
-    "Харьяа цагаачлалын газарт тусдаа цонхонд шаардлага хангах эсэх, нотлох баримт зэргийг урьдчилан зөвлөлдөж мэдээлэл авч болно.",
-    "Бүрдүүлэх бичиг баримтыг Хууль Зүйн Яамны Цагаачлал, гадаадын иргэний бодлогын газар (www.immigration.go.kr) эсвэл Hi Korea (www.hikorea.go.kr) сайтаас үзнэ."
+    "Гадаад паспортын хугацаа дууссан ч хүлээн авч, дараа нь шинээр гаргуулж бөглөж болно."
   ],
   diagTitle: "🧭 Хамрагдах эсэхээ шалгах",
   diagIntro: "Хэдэн асуултад хариулснаар хүүхэд, ах дүү, эцэг эхийн хамрагдах байдал болон хүлээгдэж буй оршин суух зөвшөөрлийг хэлж өгнө.",
@@ -177,9 +175,7 @@ vi: {
     "Người nộp: trẻ và cha mẹ (người bảo hộ) phải cùng đến. Cha mẹ không thể nộp tách riêng khỏi trẻ.",
     "Thẩm quyền: chỉ tại cơ quan chính (sở·văn phòng) có thẩm quyền nơi trẻ cư trú; văn phòng chi nhánh không giải quyết.",
     "Lệ phí: cấp tư cách 80.000 won + thẻ đăng ký 35.000 won",
-    "Hộ chiếu hết hạn vẫn được tiếp nhận, sau đó cấp lại và bổ sung.",
-    "Có thể được tư vấn trước và hướng dẫn về việc có đủ điều kiện, giấy tờ chứng minh... tại quầy tiếp nhận riêng của cơ quan xuất nhập cảnh có thẩm quyền.",
-    "Giấy tờ cần nộp xem tại trang của Cục Chính sách xuất nhập cảnh·người nước ngoài, Bộ Tư pháp (www.immigration.go.kr) hoặc Hi Korea (www.hikorea.go.kr)."
+    "Hộ chiếu hết hạn vẫn được tiếp nhận, sau đó cấp lại và bổ sung."
   ],
   diagTitle: "🧭 Tự kiểm tra đối tượng",
   diagIntro: "Trả lời vài câu hỏi để biết trẻ, anh chị em và cha mẹ có thuộc diện không, cùng tư cách lưu trú dự kiến.",
@@ -295,9 +291,7 @@ en: {
     "Who applies: the child and the parents (guardian) must visit together. Parents cannot apply separately from the child.",
     "Jurisdiction: only the main office (office or branch with jurisdiction) for the child's address; branch offices cannot process it.",
     "Fees: status grant 80,000 won + registration card 35,000 won",
-    "An expired passport can be accepted; a renewed one may be submitted later.",
-    "At the dedicated counter of the competent immigration office you can receive prior consultation and guidance on eligibility and supporting documents.",
-    "Documents are listed on the website of the Immigration & Foreigner Policy Headquarters, Ministry of Justice (www.immigration.go.kr) or Hi Korea (www.hikorea.go.kr)."
+    "An expired passport can be accepted; a renewed one may be submitted later."
   ],
   diagTitle: "🧭 Eligibility self-check",
   diagIntro: "Answer a few questions to see whether the child, siblings and parents qualify and what status to expect.",
@@ -413,9 +407,7 @@ ru: {
     "Кто подаёт: ребёнок и родители (опекун) приходят вместе. Родители не могут подать отдельно от ребёнка.",
     "Подведомственность: только главный орган (управление, отдел) по адресу ребёнка; в отделениях не оформляют.",
     "Сборы: предоставление статуса 80 000 вон + карта регистрации 35 000 вон",
-    "Паспорт с истёкшим сроком также принимается, затем его продлевают и досылают.",
-    "В отдельном окне компетентного органа иммиграции можно получить предварительную консультацию о соответствии условиям и подтверждающих документах.",
-    "Перечень документов — на сайте Главного управления иммиграции и политики в отношении иностранцев Министерства юстиции (www.immigration.go.kr) или Hi Korea (www.hikorea.go.kr)."
+    "Паспорт с истёкшим сроком также принимается, затем его продлевают и досылают."
   ],
   diagTitle: "🧭 Самопроверка соответствия",
   diagIntro: "Ответьте на несколько вопросов, чтобы узнать, подходят ли ребёнок, братья и сёстры и родители и какой статус ожидается.",
@@ -531,9 +523,7 @@ ko: {
     "신청 대상: 아동과 부모(보호자)가 함께 방문해야 합니다. 부모가 아동과 분리해 신청할 수 없습니다.",
     "관할: 아동의 주소지 관할 본소(청·사무소)에서만 가능하며, 출장소에서는 처리할 수 없습니다.",
     "수수료: 자격부여 8만 원 + 등록증 3만 5천 원",
-    "여권 유효기간이 지난 경우에도 접수할 수 있으며, 추후 재발급해 보완하면 됩니다.",
-    "관할 출입국관서의 별도 접수창구에서 자격요건 해당 여부, 증빙자료 등에 대한 사전 상담과 안내를 받을 수 있습니다.",
-    "제출서류는 법무부 출입국·외국인정책본부 홈페이지(www.immigration.go.kr) 또는 하이코리아(www.hikorea.go.kr)에서 확인할 수 있습니다."
+    "여권 유효기간이 지난 경우에도 접수할 수 있으며, 추후 재발급해 보완하면 됩니다."
   ],
   diagTitle: "🧭 대상 여부 자가진단",
   diagIntro: "몇 가지 질문에 답하면 아동·형제자매·부모의 해당 여부와 예상 체류자격을 알려 드립니다.",
