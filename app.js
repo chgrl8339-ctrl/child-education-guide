@@ -64,6 +64,7 @@ function computeResult(t) {
   return { key: key, notes: notes };
 }
 
+var TAP_HINT = {"mn":"👇 Дарж дэлгэрэнгүй шалгана уу","ko":"👇 항목을 눌러서 확인하세요","en":"👇 Tap each tab to check","vi":"👇 Chạm từng mục để xem","ru":"👇 Нажмите на раздел, чтобы проверить","my":"👇 အသေးစိတ် ကြည့်ရန် နှိပ်ပါ","bn":"👇 দেখতে প্রতিটি ট্যাবে ট্যাপ করুন","uz":"👇 Tekshirish uchun boʻlimga bosing","ur":"👇 دیکھنے کے لیے ہر ٹیب پر ٹیپ کریں","th":"👇 แตะแต่ละหัวข้อเพื่อตรวจสอบ","km":"👇 ចុចលើផ្នែកនីមួយៗដើម្បីពិនិត្យ","tl":"👇 Pindutin ang bawat tab para tingnan"};
 function render() {
   var t = DATA[state.lang] || DATA.mn;
   var app = document.getElementById("app");
@@ -202,9 +203,11 @@ function render() {
   app.innerHTML =
     '<div class="topbar">' +
       '<a class="fb-badge" href="https://www.facebook.com/MonKoreaLaw" target="_blank" rel="noopener">' + t.badge + "</a>" +
+      '<div class="lang-hint">Tap a flag to change language 👇</div>' +
       '<div class="lang-switch">' + langButtons + "</div>" +
     "</div>" +
     '<div class="hero"><h1>' + t.title + "</h1><p>" + t.subtitle + "</p></div>" +
+    '<div class="tap-hint">' + (TAP_HINT[state.lang] || TAP_HINT.en) + '</div>' +
     '<div class="tabs">' + tabButtons + "</div>" +
     bodyHtml +
     '<div class="footer-cta">' +
